@@ -1,0 +1,17 @@
+{
+  "name": "wa-status-watcher",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot untuk auto-check status yang belum dilihat",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.4.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "keywords": ["whatsapp", "bot", "status", "watcher"],
+  "author": "Ditzz",
+  "license": "MIT"
+}
